@@ -15,9 +15,3 @@ Stay up to date with new content sent straight to your inbox! No more worrying a
 ### Meet people like you
 
 Join a community of other subscribers who share the same interests.
-
----
-
-### Start your own thing
-
-Enjoying the experience? Get started for free and set up your very own subscription business using [Ghost](https://ghost.org), the same platform that powers this website.

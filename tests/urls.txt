@@ -9,7 +9,7 @@
 /tag/engenharia-de-software/ | html | O valor da canonicidade
 /tag/nubank/ | html | O valor da canonicidade
 /author/felipehummel/ | html | O valor da canonicidade
-/about/ | html | About this site
+/about/ | html | Sobre o blog
 /signup/ | html | Obrigado por assinar!
 /author/ghost-user/ | html | The Internet
 /page/1/ | redir | /

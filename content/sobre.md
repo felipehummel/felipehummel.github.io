@@ -2,8 +2,10 @@
 title: "Sobre mim"
 ---
 
-Sou Felipe Hummel, atualmente Staff Software Engineer no Nubank, onde trabalho há 5 anos. Por lá já fui também Tech Manager e Engineer Manager.
+Sou Felipe Hummel, engenheiro de software. Hoje toco projetos próprios, como o [Veredas](https://nasveredas.org), um banco público de questões de vestibular.
 
-Moro em São Paulo há 7 anos, mas nasci e cresci em Manaus, onde fiz faculdade e conheci minha incrível esposa.
+Antes disso, trabalhei cerca de 7 anos no Nubank, onde liderei a vertical PJ do zero até milhões de clientes, e cerca de 2 anos na Árvore, como staff engineer.
 
-Se quiser trocar alguma ideia ou me perguntar qualquer coisa pode me mandar email no felipehummel at gmail. Ou me pingar no [Twitter](https://twitter.com/felipehummel).
+Moro em São Paulo há mais de 10 anos, mas nasci e cresci em Manaus, onde fiz faculdade e conheci minha incrível esposa.
+
+Se quiser trocar alguma ideia ou me perguntar qualquer coisa, pode me mandar email no felipehummel at gmail. Ou me pingar no [Twitter](https://twitter.com/felipehummel).

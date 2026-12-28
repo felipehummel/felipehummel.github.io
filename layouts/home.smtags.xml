@@ -1,0 +1,1 @@
+{{ partial "sitemap.html" (where site.Pages "Kind" "term") -}}

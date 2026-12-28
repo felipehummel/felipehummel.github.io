@@ -1,0 +1,12 @@
+{{ define "main" }}
+<main class="inner feed">
+<header class="feed-header">
+{{ with .Params.photo }}<img class="avatar" src="{{ . | relURL }}" alt="" width="80" height="80">{{ end }}
+<h1>{{ .Title }}</h1>
+{{ with .Params.bio }}<p>{{ . }}</p>{{ end }}
+{{ with .Params.location }}<p><strong>{{ . }}</strong></p>{{ end }}
+<p>{{ with .Params.website }}<a href="{{ . }}">{{ . }}</a> · {{ end }}<a href="{{ .Params.x }}">{{ path.Base .Params.x | printf "@%s" }} no X</a></p>
+</header>
+{{ if .Params.posts }}{{ range where site.RegularPages "Section" "posts" }}{{ partial "card.html" (dict "page" .) }}{{ end }}{{ end }}
+</main>
+{{ end }}

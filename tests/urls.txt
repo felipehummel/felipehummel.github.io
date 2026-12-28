@@ -1,0 +1,43 @@
+# Endereços que respondiam no Ghost. Formato: caminho | tipo | trecho que tem de aparecer (ou destino, em redir)
+/ | html | programação e aleatoriedades
+/wheres-my-feedback-loop/ | html | It was the end of 2019
+/cade-meu-feedback/ | html | Era final de 2019
+/o-valor-da-canonicidade/ | html | Qual é a stack aí do Nubank
+/sobre/ | html | Sobre mim
+/tag/carreira/ | html | Cadê meu feedback?
+/tag/gestao/ | html | Cadê meu feedback?
+/tag/engenharia-de-software/ | html | O valor da canonicidade
+/tag/nubank/ | html | O valor da canonicidade
+/author/felipehummel/ | html | O valor da canonicidade
+/about/ | html | About this site
+/signup/ | html | Obrigado por assinar!
+/author/ghost-user/ | html | The Internet
+/page/1/ | redir | /
+/rss/ | feed | 3
+/tag/carreira/rss/ | feed | 1
+/tag/gestao/rss/ | feed | 1
+/tag/engenharia-de-software/rss/ | feed | 1
+/tag/nubank/rss/ | feed | 1
+/author/felipehummel/rss/ | feed | 3
+/author/ghost-user/rss/ | feed | 0
+/content/images/2022/12/DSC02731.jpg | arquivo |
+/content/images/2022/12/DSC02731_o.jpg | arquivo |
+/content/images/2022/12/DSC06863.jpg | arquivo |
+/content/images/2022/12/DSC06863_o.jpg | arquivo |
+/content/images/2022/12/einar-h-reynis-oLMp0HdBovo-unsplash-2.jpeg | arquivo |
+/content/images/2022/12/einar-h-reynis-oLMp0HdBovo-unsplash-2_o.jpeg | arquivo |
+/content/images/size/w1000/2022/12/einar-h-reynis-oLMp0HdBovo-unsplash-2.jpeg | arquivo |
+/content/images/size/w1200/2022/12/einar-h-reynis-oLMp0HdBovo-unsplash-2.jpeg | arquivo |
+/content/images/size/w2000/2022/12/DSC02731.jpg | arquivo |
+/content/images/size/w2000/2022/12/DSC06863.jpg | arquivo |
+/content/images/size/w2000/2022/12/einar-h-reynis-oLMp0HdBovo-unsplash-2.jpeg | arquivo |
+/content/images/size/w300/2022/12/einar-h-reynis-oLMp0HdBovo-unsplash-2.jpeg | arquivo |
+/content/images/size/w600/2022/12/einar-h-reynis-oLMp0HdBovo-unsplash-2.jpeg | arquivo |
+/sitemap.xml | arquivo | wheres-my-feedback-loop
+/sitemap-posts.xml | arquivo | /o-valor-da-canonicidade/
+/sitemap-pages.xml | arquivo | /signup/
+/sitemap-tags.xml | arquivo | /tag/gestao/
+/sitemap-authors.xml | arquivo | /author/ghost-user/
+/favicon.ico | arquivo |
+/favicon.png | arquivo |
+/robots.txt | arquivo | Sitemap:

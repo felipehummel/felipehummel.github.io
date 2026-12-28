@@ -1,0 +1,6 @@
+{{ define "main" }}
+<main class="inner feed">
+<header class="feed-header"><h1>{{ .Title }}</h1><p>A collection of {{ len .Pages }} {{ cond (eq (len .Pages) 1) "post" "posts" }}</p></header>
+{{ range .Pages }}{{ partial "card.html" (dict "page" .) }}{{ end }}
+</main>
+{{ end }}

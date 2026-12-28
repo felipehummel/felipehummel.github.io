@@ -1,0 +1,30 @@
+{{ define "main" }}
+{{- $post := eq .Section "posts" }}
+<main>
+<article class="post">
+  <header class="post-header">
+    {{- if $post }}{{ with .GetTerms "tags" }}{{ with index . 0 }}<a class="tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{- if $post }}
+    {{- with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    <div class="byline">
+      <img class="avatar" src="{{ site.Params.authorPhoto }}" alt="" width="52" height="52">
+      <div><a href="{{ site.Params.authorPath | relURL }}">{{ site.Params.author }}</a>
+      <div class="meta">{{ partial "date.html" . }} • {{ partial "readtime.html" . }}</div></div>
+    </div>
+    {{- end }}
+  </header>
+  {{- with .Params.image }}
+  <figure class="cover"><img src="{{ . | relURL }}" alt="{{ $.Title }}">{{ with $.Params.imageCaption }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}</figure>
+  {{- end }}
+  <div class="content">
+{{ .Content }}
+  </div>
+</article>
+{{- if $post }}
+<aside class="inner feed more">
+{{ range where (where site.RegularPages "Section" "posts") "RelPermalink" "ne" .RelPermalink | first 3 }}{{ partial "card.html" (dict "page" . "tag" false) }}{{ end }}
+</aside>
+{{- end }}
+</main>
+{{ end }}

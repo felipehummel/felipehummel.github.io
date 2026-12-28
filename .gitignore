@@ -1,0 +1,7 @@
+public/
+resources/
+.hugo_build.lock
+# A exportação do Ghost pode ter dados de assinantes: nunca versionar.
+*.zip
+*.csv
+export*.json

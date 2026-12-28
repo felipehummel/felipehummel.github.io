@@ -1,0 +1,66 @@
+baseURL = "https://www.felipehummel.com/"
+defaultContentLanguage = "pt-br"
+title = "Felipe | Hummel"
+timeZone = "America/Sao_Paulo"
+enableRobotsTXT = true
+removePathAccents = true
+capitalizeListTitles = false
+disableKinds = ["taxonomy", "section"]
+
+[languages.pt-br]
+  locale = "pt-BR"
+
+[params]
+  description = "programação e aleatoriedades"
+  author = "Felipe Hummel"
+  authorPhoto = "https://www.gravatar.com/avatar/46686e52a2294bf308fe3ac9af288790?s=250&r=x&d=mp"
+  authorPath = "/author/felipehummel/"
+  x = "https://x.com/felipehummel"
+  googleAnalytics = "G-JR4R5TV1QY"
+
+[taxonomies]
+  tag = "tags"
+
+# Mesmos endereços que o blog tinha no Ghost.
+[permalinks.page]
+  posts = "/:slug/"
+[permalinks.term]
+  tags = "/tag/:slug/"
+
+[outputs]
+  home = ["html", "feed", "smposts", "smpages", "smtags", "smauthors"]
+  term = ["html", "feed"]
+  page = ["html"]
+
+# Os feeds saem em .../rss/index.xml, que o GitHub Pages entrega em .../rss/.
+[outputFormats.feed]
+  mediaType = "application/rss+xml"
+  baseName = "rss/index"
+
+# O Ghost dividia o sitemap em quatro; estes endereços continuam existindo.
+[outputFormats.smposts]
+  mediaType = "application/xml"
+  baseName = "sitemap-posts"
+[outputFormats.smpages]
+  mediaType = "application/xml"
+  baseName = "sitemap-pages"
+[outputFormats.smtags]
+  mediaType = "application/xml"
+  baseName = "sitemap-tags"
+[outputFormats.smauthors]
+  mediaType = "application/xml"
+  baseName = "sitemap-authors"
+
+[markup.goldmark.extensions]
+  typographer = false
+[markup.goldmark.renderer]
+  unsafe = true
+
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 1
+[[menus.main]]
+  name = "Sobre mim"
+  pageRef = "/sobre"
+  weight = 2

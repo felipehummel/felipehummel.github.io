@@ -1,0 +1,1 @@
+{{ partial "feed.html" (dict "title" site.Title "self" (absURL "rss/") "pages" (where site.RegularPages "Section" "posts")) -}}

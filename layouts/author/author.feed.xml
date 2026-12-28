@@ -1,0 +1,2 @@
+{{ $p := slice }}{{ if .Params.posts }}{{ $p = where site.RegularPages "Section" "posts" }}{{ end -}}
+{{ partial "feed.html" (dict "title" (printf "%s - %s" .Title site.Title) "self" (printf "%srss/" .Permalink) "pages" $p) -}}

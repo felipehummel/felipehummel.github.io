@@ -1,0 +1,6 @@
+{{ define "main" }}
+<div class="hero"><div><h1>{{ site.Title }}</h1><p>{{ site.Params.description }}</p></div></div>
+<main class="inner feed feed-home">
+{{ range where site.RegularPages "Section" "posts" }}{{ partial "card.html" (dict "page" .) }}{{ end }}
+</main>
+{{ end }}

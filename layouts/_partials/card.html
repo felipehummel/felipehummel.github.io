@@ -1,0 +1,14 @@
+{{- $p := .page -}}
+<article class="card">
+  {{- with $p.Params.image }}
+  <a class="card-image" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . | relURL }}" alt="" loading="lazy"></a>
+  {{- end }}
+  <div class="card-text">
+    <a href="{{ $p.RelPermalink }}">
+      {{- if ne $.tag false }}{{ with index ($p.Params.tags | default slice) 0 }}<span class="tag">{{ . }}</span>{{ end }}{{ end }}
+      <h2>{{ $p.Title }}</h2>
+      <p>{{ $p.Description | default (partial "excerpt.html" $p) }}</p>
+    </a>
+    <div class="meta">{{ partial "date.html" $p }} · {{ partial "readtime.html" $p }}</div>
+  </div>
+</article>

@@ -1,0 +1,4 @@
+{{- /* Mesma conta do Ghost: 275 palavras por minuto, mais 12 segundos da capa. */ -}}
+{{- $s := div (mul (len (findRE `[a-zA-ZÀ-ÿ0-9_]+` .Plain)) 60.0) 275.0 -}}
+{{- if .Params.image }}{{ $s = add $s 12 }}{{ end -}}
+{{- return (printf "%d min read" (int (math.Max 1 (math.Round (div $s 60.0))))) -}}

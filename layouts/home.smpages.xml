@@ -1,0 +1,1 @@
+{{ partial "sitemap.html" ((where site.RegularPages "Section" "not in" (slice "posts" "author")) | append site.Home) -}}

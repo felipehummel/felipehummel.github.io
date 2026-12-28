@@ -1,0 +1,1 @@
+{{ partial "feed.html" (dict "title" (printf "%s - %s" .Title site.Title) "self" (printf "%srss/" .Permalink) "pages" .Pages) -}}

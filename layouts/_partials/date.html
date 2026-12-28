@@ -1,0 +1,2 @@
+{{- $m := slice "jan" "fev" "mar" "abr" "mai" "jun" "jul" "ago" "set" "out" "nov" "dez" -}}
+<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02" }} {{ index $m (sub (int .Date.Month) 1) }} {{ .Date.Year }}</time>
